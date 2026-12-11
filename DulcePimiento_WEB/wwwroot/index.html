@@ -41,9 +41,9 @@
 
       <div class="content-wrap">
         <section class="metrics" aria-label="Resumen del día">
-          <article class="metric-card"><span>Pedidos Hoy</span><strong id="ordersMetric">18</strong><em class="positive">+12% hoy</em></article>
-          <article class="metric-card"><span>Pendientes</span><strong id="pendingMetric">5</strong><em>En preparación</em></article>
-          <article class="metric-card"><span>Ventas del Día</span><strong id="salesMetric">L. 1,080</strong><em>HNL · Lempiras</em></article>
+          <article class="metric-card"><span>Pedidos Hoy</span><strong id="ordersMetric">0</strong><em>Registrados hoy</em></article>
+          <article class="metric-card"><span>Pendientes</span><strong id="pendingMetric">0</strong><em>Pendientes o en preparación</em></article>
+          <article class="metric-card"><span>Ventas del Día</span><strong id="salesMetric">L. 0.00</strong><em>HNL · Lempiras</em></article>
           <article class="metric-card"><span>Productos</span><strong id="productsMetric">1</strong><em>Catálogo activo</em></article>
         </section>
 
@@ -88,7 +88,7 @@
         </section>
 
         <section class="page-panel" data-view-panel="Mis pedidos" hidden>
-          <div class="panel-heading"><div><h2>Mis pedidos</h2><p>Historial de encargos guardados en este navegador</p></div></div>
+          <div class="panel-heading"><div><h2>Mis pedidos</h2><p>Historial de pedidos registrados en la API</p></div></div>
           <div class="history-list" id="historyList"></div>
         </section>
 
@@ -103,8 +103,18 @@
     </main>
   </div>
   <div class="overlay" id="overlay"></div>
+  <div class="modal-backdrop login-backdrop" id="adminLogin" hidden>
+    <form class="modal login-card" id="adminLoginForm" aria-labelledby="loginTitle">
+      <h2 id="loginTitle">Acceso de empleados</h2>
+      <p>Inicia sesión para consultar y administrar los pedidos.</p>
+      <label for="adminPassword">Contraseña</label>
+      <input id="adminPassword" type="password" autocomplete="current-password" required>
+      <p class="login-error" id="loginError" role="alert" hidden></p>
+      <button class="primary-button" type="submit">Iniciar sesión</button>
+    </form>
+  </div>
   <div class="modal-backdrop" id="orderModal" hidden><div class="modal"><button class="modal-close" aria-label="Cerrar">×</button><h2>Detalle del pedido</h2><div id="modalContent"></div></div></div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="app.js?v=3"></script>
+  <script src="app.js?v=6"></script>
 </body>
 </html>
